@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arinjayan N – Software Development Intern</title>
+<meta name="claude:search" content="A single-page developer portfolio for a BCA student in Bangalore seeking a software development internship. It has an intro, an expandable project on an AI-powered IoT pet device, skills, education and contact links, with light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F4; --surface:#FFFFFF; --ink:#14213D; --muted:#4A5873; --rule:#C5CCD6; --accent:#2F4BFF; --mark:#FFD84D; --on-accent:#FFFFFF;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F1626; --surface:#18223A; --ink:#E8ECF5; --muted:#9AA7C2; --rule:#2C3858; --accent:#8CA0FF; --mark:#FFD84D; --on-accent:#0F1626; color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0F1626; --surface:#18223A; --ink:#E8ECF5; --muted:#9AA7C2; --rule:#2C3858; --accent:#8CA0FF; --mark:#FFD84D; --on-accent:#0F1626; color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;margin:0;line-height:1.05}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+header.top nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-weight:500}
+header.top nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.hero{padding:72px 0 64px}
+.hero h1{font-weight:800;font-size:clamp(3rem,10vw,6.5rem);letter-spacing:-.03em}
+.hero p.lead{font-size:clamp(1.15rem,2.5vw,1.45rem);max-width:34ch;margin:24px 0 32px;color:var(--muted)}
+.hero p.lead b{color:var(--ink);font-weight:500;background:linear-gradient(transparent 60%,var(--mark) 60%)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;font-weight:500;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+section{padding:56px 0;border-top:2px solid var(--ink)}
+section>.wrap>h2{font-weight:800;font-size:2rem;margin-bottom:28px;letter-spacing:-.01em}
+.proj{border-bottom:1px solid var(--rule)}
+.proj summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:20px 0;align-items:baseline}
+.proj summary::-webkit-details-marker{display:none}
+.proj h3{font-weight:500;font-size:1.5rem}
+.proj .stack{color:var(--muted);font-size:.95rem;grid-column:1}
+.proj .year{grid-row:1;grid-column:2;color:var(--muted)}
+.proj summary:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.proj[open] summary h3{color:var(--accent)}
+.proj .body{padding:0 0 24px;max-width:62ch}
+.proj .body p{margin:0 0 12px}
+.proj .links a{margin-right:18px;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.skills h3{font-size:1.1rem;font-weight:500;margin-bottom:8px}
+.skills p{margin:0;color:var(--muted)}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--ink)}
+.tl li{position:relative;padding:0 0 28px}
+.tl li::before{content:"";position:absolute;left:-29px;top:9px;width:12px;height:12px;background:var(--accent);border-radius:50%}
+.tl .when{color:var(--muted);font-size:.95rem}
+.tl h3{font-weight:500;font-size:1.25rem;margin:2px 0 4px}
+.tl p{margin:0;max-width:60ch}
+.contact p{font-size:1.25rem;max-width:30ch;margin:0 0 20px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer button{background:none;border:0;color:var(--muted);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+@media (max-width:560px){header.top nav a{margin-left:12px}.proj summary{grid-template-columns:1fr}.proj .year{grid-row:auto;grid-column:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Arinjayan N</strong>
+    <nav><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <h1>Arinjayan N</h1>
+    <p class="lead">I’m a BCA student in Bangalore who builds web apps and IoT projects, and I’m looking for a <b>software development internship</b>.</p>
+    <div class="btns">
+      <a class="btn main" href="#work">See my projects</a>
+      <a class="btn" href="mailto:arinjayanng20@gmail.com">Email me</a>
+    </div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p style="max-width:62ch;margin:0 0 16px">Motivated and detail-oriented Bachelor of Computer Applications (BCA) student with a solid foundation in software development, data structures, and database management. Hands-on experience building web applications and managing cloud/DevOps environments through academic projects and certifications. Eager to leverage technical skills in a fast-paced IT environment as a Software Development / IT Intern.</p>
+  <p style="max-width:62ch;margin:0">Skilled in software development and data analysis, I bring strong problem-solving abilities. The role requires proficiency in Python and team work, I am confident I’m a strong fit for this position and eager to contribute effectively.</p>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Projects</h2>
+  <details class="proj" open>
+    <summary><h3>AI-Powered IoT Pet Assistant</h3><span class="year">Academic project</span><span class="stack">IoT devices, sensors, APIs, Arduino IDE, Python</span></summary>
+    <div class="body">
+      <p>An interactive AI pet device you can talk to. It listens, sends what it hears to AI APIs, and answers through a built-in speaker.</p>
+      <p>I built a web app that controls and manages the device locally over Bluetooth or localhost.</p>
+      <p>I also programmed mini-games such as Tic-Tac-Toe, where you play against an AI opponent on the touch display.</p>
+    </div>
+  </details>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Languages</h3><p>Python, Java, C++, JavaScript, SQL</p></div>
+    <div><h3>Web</h3><p>HTML5, Node.js</p></div>
+    <div><h3>Databases and cloud</h3><p>MySQL, MongoDB, Firebase</p></div>
+    <div><h3>Tools</h3><p>Git/GitHub, VS Code, Linux, Cisco Packet Tracer</p></div>
+    <div><h3>Core concepts</h3><p>Data structures and algorithms, OOP, DBMS, computer networks</p></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education and certifications</h2>
+  <ul class="tl">
+    <li><span class="when">Expected 2027</span><h3>BCA, BGS Institute of Management, Bangalore</h3><p>Data structures, computer networks, operating systems, web technologies, data science and DBMS.</p></li>
+    <li><span class="when">2024</span><h3>12th Standard, Vijaya PU College, Bangalore</h3><p>Science stream with computer science. Score: 79.18%.</p></li>
+    <li><span class="when">Certifications</span><h3>Cloud and AI courses</h3><p>Architecting Cloud Computing Solutions on Microsoft Azure and Cloud Computing (both Infosys Springboard), and AI for Beginners (HP LIFE).</p></li>
+  </ul>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Open to software development and IT internships. The fastest way to reach me is email.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:arinjayanng20@gmail.com">arinjayanng20@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/arinjayan-n">LinkedIn</a>
+  </div>
+  <footer>
+    <span>© 2026 Arinjayan N</span>
+    <button type="button" id="theme">Switch theme</button>
+  </footer>
+</div></section>
+
+<script>
+(function(){
+  var r=document.documentElement,b=document.getElementById('theme');
+  b.addEventListener('click',function(){
+    var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+    r.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
